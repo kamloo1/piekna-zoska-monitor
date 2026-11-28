@@ -10,6 +10,10 @@ on:
         description: "Wymuś pełny skan 12 miesięcy"
         type: boolean
         default: false
+      test_powiadomienia:
+        description: "Wyślij powiadomienie testowe na telefon"
+        type: boolean
+        default: false
 
 # Ręczne i zaplanowane uruchomienia nigdy nie działają równocześnie.
 concurrency:
@@ -33,6 +37,12 @@ jobs:
 
       - name: Instalacja zależności
         run: pip install -r requirements.txt
+
+      - name: Powiadomienie testowe
+        if: ${{ inputs.test_powiadomienia }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python monitor.py test-notify
 
       - name: Sprawdzenie dostępności
         run: python monitor.py check ${{ inputs.pelny_skan && '--full' || '' }}
