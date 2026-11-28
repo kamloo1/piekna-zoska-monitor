@@ -4,9 +4,9 @@
   "bledy_z_rzedu": 0,
   "kolejka": [],
   "ostatni_blad": null,
-  "ostatni_check_id": null,
-  "ostatni_pelny_skan": null,
-  "ostatnie_uruchomienie": null,
+  "ostatni_check_id": "7f3476aa2bfc",
+  "ostatni_pelny_skan": "2026-11-28T14:59:09+01:00",
+  "ostatnie_uruchomienie": "2026-11-28",
   "terminy": {},
   "wyslane_id": {}
 }
