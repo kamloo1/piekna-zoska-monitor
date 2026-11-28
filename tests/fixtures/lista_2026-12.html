@@ -1,0 +1,722 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pl">
+<head>
+    <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=utf-8"/>
+    <title>Wybór terminu</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="keywords" content=""/>
+    <meta name="description" content=""/>
+    <meta name="author" content="SoftCOM - https://www.softcom.wroc.pl"/>
+    <meta name="robots" content="all"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
+    <link rel="manifest" href="/images/icons/site.webmanifest">
+    <link rel="mask-icon" href="/images/icons/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" crossorigin="anonymous">
+
+    <link rel="stylesheet" type="text/css" href="/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/css/style.css?v=3" />
+        <script src="/js-common/jquery.min.js"></script>
+<script src="/js/bootstrap.min.js"></script>
+<script src="/js-common/jquery.cookie.js"></script>
+<script src="/js-common/jquery.countdown.js"></script>
+<script src="/js-common/jquery.countdown-pl.js"></script>
+<script src="/js/core.js?v=3"></script>
+<script src="/js/wspolne.js?v=3"></script>
+<script src="/js-common/jquery.validate.min.js"></script>
+<script src="/js-common/jquery-ui.min.js"></script>
+<script src="/js-common/jquery.form.js"></script>
+<script src="/js-common/jquery.maskedinput.js"></script>
+<script src="/js-common/jquery-ui.datepicker-pl.min.js"></script>
+<script src="/js/termin.js?v=3"></script>
+    
+    <!--plugin chat-->
+<!--    <script type="text/javascript">-->
+<!--        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();-->
+<!--        (function () {-->
+<!--            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];-->
+<!--            s1.async = true;-->
+<!--            s1.src = 'https://embed.tawk.to/5b30c1c8d0b5a547968223db/default';-->
+<!--            s1.charset = 'UTF-8';-->
+<!--            s1.setAttribute('crossorigin', '*');-->
+<!--            s0.parentNode.insertBefore(s1, s0);-->
+<!--        })();-->
+<!--    </script>-->
+    <!--end plugin chat-->
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-WGFZQHMH');
+    </script>
+    <!-- End Google Tag Manager -->
+    <!-- Meta Pixel Code -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+            n.queue=[];t=b.createElement(e);t.async=!0;
+            t.src=v;s=b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t,s)}(window, document,'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1192748311840599');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1192748311840599&ev=PageView&noscript=1" />
+    </noscript>
+    <!-- End Meta Pixel Code -->
+</head>
+<body data-page_name="rezerwacja_rezerwacja_termin">
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WGFZQHMH"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="loading"><i class="fas fa-spinner fa-spin"></i>&nbsp;Trwa komunikacja</div>
+<div id="main">
+    
+<div class="container-fluid header-container">
+
+    <nav class="navbar navbar-expand-md row">
+        <div class="d-none d-md-block col-xs-9 col-sm-9 col-md-2">
+            <a href="https://www.teatrwybrzeze.pl/">
+                <img class="logo img-fluid"
+                     src="/images/layout/teatr-wybrzeze-logo2.png"
+                     alt="Teatr Wybrzeże Logo"/>
+            </a>
+        </div>
+        <div class="col-xs-12 col-sm-12 col-md-8">
+            <div class="d-md-none"
+                 style="width: 70%;float: left">
+                <a href="https://www.teatrwybrzeze.pl/">
+                    <img class="logo img-fluid"
+                         src="/images/layout/teatr-wybrzeze-logo2.png"
+                         alt="Teatr Wybrzeże Logo"/>
+                </a>
+            </div>
+            <div style="width:25%;"
+                 class="float-right">
+                <!--                <button class="navbar-toggler float-right" type="button" data-toggle="collapse" data-target="#collapsibleNavbar" >-->
+                <!--                    <i class="fas fa-bars"></i>-->
+                <!--                </button>-->
+                <button class="navbar-toggler float-right"
+                        onclick="$('#mySidenav').css('width', '300px'); $('.sidenav').css('border-left', '1px solid #dddddd');">
+                    <img src="/images/layout/black.png"
+                         class="mobile-menu-bars"
+                         alt="menu"/>
+                </button>
+                <div class="clear: both"></div>
+            </div>
+
+            <div style="clear:both"></div>
+            <div class="collapse navbar-collapse d-none d-md-flex justify-content-around"
+                 id="collapsibleNavbar">
+
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="https://bilety.teatrwybrzeze.pl/towary/index.html" class="nav-item nav-link ">Sklep on-line</a>                    </li>
+                    <li class="nav-item">
+                        <a href="/" class="nav-item nav-link current">Bilety on-line</a>                    </li>
+                    <li class="nav-item">
+                        <a href="/informacja/regulamin.html" class="nav-item nav-link ">Regulamin</a>                    </li>
+                    <li class="nav-item">
+                        <a href="https://www.teatrwybrzeze.pl/"
+                           class="nav-item nav-link">Powrót do strony głównej Teatru
+                            <img src="/images/ikonysvg/open-in-new-tab.svg"
+                                 class="icon-open-link"
+                                 alt="Przejdź na stronę główną teatru"/></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="d-none d-md-block col-md-2">
+            <ul class="navbar-nav float-right opt-top-right">
+                <li class="nav-item d-inline-flex align-items-center px-2">
+                    <div id="clock"
+                         title="Pozostały czas do końca sesji"></div>
+                </li>
+                <li class="nav-item px-2">
+                    <!--                    <a href="/towary/index.html?szukaj=Szukaj" class="nav-link-top-right">-->
+                    <!--                        <img src="/images/ikonysvg/search.svg" alt="szukaj" class="menu-icon-search" />-->
+                    <!--                    </a>-->
+                    <a href="#"
+                       class="nav-link-top-right"
+                       data-toggle="modal"
+                       data-target="#searchModal">
+                        <img src="/images/ikonysvg/search.svg"
+                             alt="szukaj"
+                             class="menu-icon-search"/>
+                    </a>
+                </li>
+                <li class="nav-item px-2">
+
+                    <a href="/koszyk/index.html"
+                       class="nav-link-top-right"
+                       style="position: relative">
+                        <span class="menu-cart-counter d-none">0</span>                        <img src="/images/ikonysvg/cart.svg"
+                             alt="szukaj"
+                             class="menu-icon-cart"/>
+                    </a>
+                </li>
+                <li class="nav-item px-3">
+                                        <a href="/uzytkownik/login.html"
+                       class="nav-link-top-right niezalogowany">
+                        <img src="/images/ikonysvg/profile.svg"
+                             alt="szukaj"
+                             class="menu-icon-profile"/>
+                    </a>
+                </li>
+            </ul>
+            <a href="https://bilety.teatrwybrzeze.pl/uzytkownik/zmiana_hasla.html"
+               class="logoutOpt">Zmiana hasła</a>
+            <a href="https://bilety.teatrwybrzeze.pl/uzytkownik/edycja.html"
+               class="logoutOpt">Edycja danych</a>
+            <a href="https://bilety.teatrwybrzeze.pl/uzytkownik/logout.html"
+               class="logoutOpt">Wyloguj</a>
+        </div>
+        <div style="clear: both"></div>
+        <!--begin mobile navigation-->
+        <div id="mySidenav"
+             class="sidenav d-block d-md-none">
+            <a href="javascript:void(0)"
+               class="closebtn"
+               onclick="$('#mySidenav').css('width', '0');$('.sidenav').css('border-left', '0');">&times;</a>
+            <ul class="navbar-nav">
+
+                <li class="nav-item d-md-none">
+                    <!--                    <a href="/towary/index.html?szukaj=Szukaj" class="nav-item nav-link">Szukaj</a>-->
+                    <a href="#"
+                       class="nav-item nav-link"
+                       data-toggle="modal"
+                       data-target="#searchModal">Szukaj</a>
+                </li>
+                <li class="nav-item d-md-none"
+                    style="position: relative">
+                                        <a href="/koszyk/index.html"
+                       class="nav-item nav-link">Koszyk</a>
+                </li>
+
+                <li class="nav-item d-md-none">
+                    <a href="/uzytkownik/logout.html" class="nav-item nav-link">Logowanie</a>                </li>
+                                <li class="nav-item">
+                    <a href="https://bilety.teatrwybrzeze.pl/towary/index.html" class="nav-item nav-link">Sklep on-line</a>
+                </li>
+                <li class="nav-item">
+                    <!--                    <a href="/rezerwacja/wydarzenie.html" class="nav-item nav-link">Bilety On-line</a>-->
+                    <a href="/"
+                       class="nav-item nav-link">Bilety on-line</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/informacja/regulamin.html"
+                       class="nav-item nav-link">Regulamin</a>
+                </li>
+                <li class="nav-item">
+                    <a href="https://www.teatrwybrzeze.pl/"
+                       class="nav-item nav-link">Powrót do strony głównej Teatru
+                        <img src="/images/ikonysvg/open-in-new-tab.svg"
+                             class="icon-open-link"
+                             alt="Przejdź na stronę główną teatru"/></a>
+                </li>
+            </ul>
+        </div>
+        <!--end mobile navigation-->
+    </nav>
+
+
+    <div class="page-visible-title">Bilety online</div>
+</div>
+
+    <div id="container" class="container">
+        <div id="page">
+            <br/>
+
+            <div id="block-content" class="clearfix"><input type="hidden" name="viewForJs" id="viewForJs" value="lista">
+    <div class="monthly-range-selector-wrapper mt-5 mb-5">
+
+        <div class="monthly-range-selector">
+            <span class="prev-months" title="Poprzednie"><i class="fas fa-arrow-left"></i></span>
+            <a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2026-11-28&amp;data_do=2027-02-27&amp;range_name=kwartal" class="termin-month-selector ">Najbliższy kwartał</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2026-11-28&amp;data_do=2027-08-01&amp;range_name=sezon" class="termin-month-selector ">Cały sezon</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2026-11-01&amp;data_do=2026-11-30" class="termin-month-selector">Listopad</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2026-12-01&amp;data_do=2026-12-31" class="termin-month-selector active-month">Grudzień</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2027-01-01&amp;data_do=2027-01-31" class="termin-month-selector">Styczeń</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2027-02-01&amp;data_do=2027-02-28" class="termin-month-selector">Luty</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2027-03-01&amp;data_do=2027-03-31" class="termin-month-selector">Marzec</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2027-04-01&amp;data_do=2027-04-30" class="termin-month-selector">Kwiecień</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2027-05-01&amp;data_do=2027-05-31" class="termin-month-selector">Maj</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2027-06-01&amp;data_do=2027-06-30" class="termin-month-selector">Czerwiec</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2027-07-01&amp;data_do=2027-07-31" class="termin-month-selector">Lipiec</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2027-08-01&amp;data_do=2027-08-31" class="termin-month-selector">Sierpień</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2027-09-01&amp;data_do=2027-09-30" class="termin-month-selector">Wrzesień</a><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2027-10-01&amp;data_do=2027-10-31" class="termin-month-selector">Październik</a>            <span class="next-months" title="Następne miesiące"><i class="fas fa-arrow-right"></i></span>
+            <a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=kalendarz&amp;data_od=2026-12-01&amp;data_do=2026-12-31" class="show-as-calendar d-none d-md-inline-block" title="Widok Kalendarza"><img src="/images/ikonysvg/grid-inactive.svg" class="icon-show-as-calendar" /></a><span class="show-as-list d-none d-md-inline-block" title="Widok listy"><img src="/images/ikonysvg/list-active.svg" class="icon-show-as-list" /></span>
+        </div>
+        <!--        <div style="float: right; width: 10%; border: 1px solid black">-->
+        <!---->
+        <!--            -->
+        <!--        </div>-->
+        <!--        <div style="clear: both"></div>-->
+
+    </div>
+
+    <div class="month-switch-wrapper mb-4">
+        <a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2026-11-01&amp;data_do=2026-11-30" class="d-inline-block termin-left-link"><img src="images/ikonysvg/arrow-left.svg" alt="następny" /></a><span class="d-inline-block calendar-nazwa-miesiaca">Grudzień 2026</span><a href="https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&amp;data_od=2027-01-01&amp;data_do=2027-01-31" class="d-inline-block termin-right-link"><img src="images/ikonysvg/arrow-right.svg" alt="następny" /></a>    </div>
+    <div class="mt-4 mb-4 karnet-row">
+        <div class="karnet-row-cell">Bilet Otwarty / Karnet</div>
+        <div class="karnet-row-cell"><img src="/images/ikonysvg/ticket-76.svg" class="termin-info-icon" />&nbsp;&nbsp;Bilety od 100.00 PLN (jednoosobowy)</div><div class="karnet-row-cell" style="padding-top: 10px"><input type="button" class="btn btn-small float-md-right kup-bilet-btn" value="Kup bilet" onclick="document.location.href='https://bilety.teatrwybrzeze.pl/bony/vouchery-serie.html';" /></div>    </div>
+    <div style="clear: both"></div>
+    <div class="terminy-lista">
+        
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Wtorek</span><br /><span class="dzien-numer">01</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Syn, matka i ojciec siedzą przy stole i długo milczą</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/syn-matka-i-ojciec-siedza-przy-stole-i-dlugo-milcza" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Viktoria Dulak</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Malarnia, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Czwartek</span><br /><span class="dzien-numer">03</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">17:00</span><br /><span class="lista-wydarzenie-nazwa">Memling, czyli historia końca świata</span><div class="termin-info-dodatkowe">19. MIĘDZYNARODOWY FESTIWAL BOSKA KOMEDIA | ENG SURTITLES</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/memling-czyli-historia-konca-swiata" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Agata Duda Gracz</span></li><!--                                    <li><img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>-->
+<!--                                        <span>&nbsp;&nbsp;--><!--</span>-->
+<!--                                    </li>-->
+                                    <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Opera Krakowska, Kraków</span> </li></ul></div><div class="termin-przycisk">                                    <span class="float-md-right text-center">
+                                        POKAZ FESTIWALOWY W KRAKOWIE                                    </span>
+                                    </div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">18:00</span><br /><span class="lista-wydarzenie-nazwa">Między słowami. Warsztat do spektaklu „Syn, matka i ojciec siedzą przy stole i długo milczą”.</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="" target="_blank">Informacje o wydarzeniu</a></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 20.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Malarnia, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/nienumerowane.html?id=9239" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">20:00</span><br /><span class="lista-wydarzenie-nazwa">Memling, czyli historia końca świata</span><div class="termin-info-dodatkowe">19. MIĘDZYNARODOWY FESTIWAL BOSKA KOMEDIA | ENG SURTITLES</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/memling-czyli-historia-konca-swiata" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Agata Duda Gracz</span></li><!--                                    <li><img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>-->
+<!--                                        <span>&nbsp;&nbsp;--><!--</span>-->
+<!--                                    </li>-->
+                                    <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Opera Krakowska, Kraków</span> </li></ul></div><div class="termin-przycisk">                                    <span class="float-md-right text-center">
+                                        POKAZ FESTIWALOWY W KRAKOWIE                                    </span>
+                                    </div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Piątek</span><br /><span class="dzien-numer">04</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">18:00</span><br /><span class="lista-wydarzenie-nazwa">Zwiedzanie z widokiem na Jarmark Bożonarodzeniowy</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="" target="_blank">Informacje o wydarzeniu</a></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 30.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Sobota</span><br /><span class="dzien-numer">05</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">13:00</span><br /><span class="lista-wydarzenie-nazwa">Szelmostwa Lisa Witalisa</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/szelmostwa-lisa-witalisa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Joanna Zdrada</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9206" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">18:00</span><br /><span class="lista-wydarzenie-nazwa">Syn, matka i ojciec siedzą przy stole i długo milczą</span><div class="termin-info-dodatkowe">SPEKTAKL Z TŁUMACZENIEM NA POLSKI JĘZYK MIGOWY</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/syn-matka-i-ojciec-siedza-przy-stole-i-dlugo-milcza" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Viktoria Dulak</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Malarnia, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Testament psa</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/testament-psa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Cezary Tomaszewski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Kameralna, Sopot</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Niedziela</span><br /><span class="dzien-numer">06</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">11:00</span><br /><span class="lista-wydarzenie-nazwa">Szelmostwa Lisa Witalisa</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/szelmostwa-lisa-witalisa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Joanna Zdrada</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9207" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">13:00</span><br /><span class="lista-wydarzenie-nazwa">Szelmostwa Lisa Witalisa</span><div class="termin-info-dodatkowe">Tłumaczenie symultaniczne na język ukraiński (w słuchawkach)</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/szelmostwa-lisa-witalisa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Joanna Zdrada</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9208" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">16:00</span><br /><span class="lista-wydarzenie-nazwa">Czytanie mikołajkowe z widokiem na Jarmark Bożonarodzeniowy. Opowieść wigilijna</span><div class="termin-info-dodatkowe">OBOWIĄZUJĄ ZAPISY</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/wydarzenia/czytanie-mikolajkowe-z-widokiem-na-jarmark-bozonarodzeniowy-opowiesc-wigilijna" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk">                                    <span class="float-md-right text-end">
+                                        Wstęp wolny                                    </span>
+                                    </div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">18:00</span><br /><span class="lista-wydarzenie-nazwa">Syn, matka i ojciec siedzą przy stole i długo milczą</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/syn-matka-i-ojciec-siedza-przy-stole-i-dlugo-milcza" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Viktoria Dulak</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Malarnia, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Testament psa</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/testament-psa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Cezary Tomaszewski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Kameralna, Sopot</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Poniedziałek</span><br /><span class="dzien-numer">07</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">18:00</span><br /><span class="lista-wydarzenie-nazwa">Odcienie zimy nad Jarmarkiem Bożonarodzeniowym – warsztat malarski z Zuzą Szypowicz</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="" target="_blank">Informacje o wydarzeniu</a></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 20.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Wtorek</span><br /><span class="dzien-numer">08</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">10:00</span><br /><span class="lista-wydarzenie-nazwa">Szelmostwa Lisa Witalisa</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/szelmostwa-lisa-witalisa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Joanna Zdrada</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">12:00</span><br /><span class="lista-wydarzenie-nazwa">Szelmostwa Lisa Witalisa</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/szelmostwa-lisa-witalisa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Joanna Zdrada</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9210" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Testament psa</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/testament-psa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Cezary Tomaszewski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Kameralna, Sopot</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Syn, matka i ojciec siedzą przy stole i długo milczą</span><div class="termin-info-dodatkowe">SPEKTAKL STUDENTA</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/syn-matka-i-ojciec-siedza-przy-stole-i-dlugo-milcza" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Viktoria Dulak</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Malarnia, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Środa</span><br /><span class="dzien-numer">09</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">11:00</span><br /><span class="lista-wydarzenie-nazwa">Szelmostwa Lisa Witalisa</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/szelmostwa-lisa-witalisa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Joanna Zdrada</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9211" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Testament psa</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/testament-psa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Cezary Tomaszewski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Kameralna, Sopot</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Syn, matka i ojciec siedzą przy stole i długo milczą</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/syn-matka-i-ojciec-siedza-przy-stole-i-dlugo-milcza" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Viktoria Dulak</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Malarnia, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Czwartek</span><br /><span class="dzien-numer">10</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Syn, matka i ojciec siedzą przy stole i długo milczą</span><div class="termin-info-dodatkowe">TEATRALNY CZWARTEK, PERFORMANCE WITH ENGLISH SURTITLES</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/syn-matka-i-ojciec-siedza-przy-stole-i-dlugo-milcza" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Viktoria Dulak</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Malarnia, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Testament psa</span><div class="termin-info-dodatkowe">TEATRALNY CZWARTEK</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/testament-psa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Cezary Tomaszewski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Kameralna, Sopot</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Piątek</span><br /><span class="dzien-numer">11</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Awantura w Chioggi</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/awantura-w-chioggi" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Paweł Aigner</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9191" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Sobota</span><br /><span class="dzien-numer">12</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">15:00</span><br /><span class="lista-wydarzenie-nazwa">Awantura w Chioggi</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/awantura-w-chioggi" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Paweł Aigner</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:30</span><br /><span class="lista-wydarzenie-nazwa">Upiory</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/upiory" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Olga Grzelak</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Niedziela</span><br /><span class="dzien-numer">13</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">11:00</span><br /><span class="lista-wydarzenie-nazwa">Zwiedzanie z widokiem na Jarmark Bożonarodzeniowy</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="" target="_blank">Informacje o wydarzeniu</a></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 30.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/nienumerowane.html?id=9241" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">15:00</span><br /><span class="lista-wydarzenie-nazwa">Awantura w Chioggi</span><div class="termin-info-dodatkowe">SPEKTAKL NA KOZETCE</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/awantura-w-chioggi" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Paweł Aigner</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:30</span><br /><span class="lista-wydarzenie-nazwa">Upiory</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/upiory" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Olga Grzelak</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Wtorek</span><br /><span class="dzien-numer">15</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Ciemności kryją ziemię</span><div class="termin-info-dodatkowe">DYSKUSYJNY KLUB TEATRALNY</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/ciemnosci-kryja-ziemie" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Tomasz Fryzeł</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9214" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Środa</span><br /><span class="dzien-numer">16</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">11:00</span><br /><span class="lista-wydarzenie-nazwa">Ciemności kryją ziemię</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/ciemnosci-kryja-ziemie" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Tomasz Fryzeł</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9215" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">18:00</span><br /><span class="lista-wydarzenie-nazwa">Pełnym głosem. Doświadczalnia teatralna z Sylwią Górą</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="" target="_blank">Informacje o wydarzeniu</a></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 20.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/nienumerowane.html?id=9244" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">20:00</span><br /><span class="lista-wydarzenie-nazwa">Niepokój</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/niepokoj" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Grzegorz Wiśniewski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Kameralna, Sopot</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Czwartek</span><br /><span class="dzien-numer">17</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Żywot i śmierć pana Hersha Libkina z Sacramento w stanie Kalifornia</span><div class="termin-info-dodatkowe">TEATRALNY CZWARTEK</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/zywot-i-smierc-pana-hersha-libkina-z-sacramento-w-stanie-kalifornia" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Adam Orzechowski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Piątek</span><br /><span class="dzien-numer">18</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">11:00</span><br /><span class="lista-wydarzenie-nazwa">Niepokój</span><div class="termin-info-dodatkowe">SPEKTAKL SENIORA</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/niepokoj" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Grzegorz Wiśniewski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 30.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Kameralna, Sopot</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">18:00</span><br /><span class="lista-wydarzenie-nazwa">Jej słowo. Jego słowo.</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/jej-slowo-jego-slowo" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Adam Orzechowski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Malarnia, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9202" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Żywot i śmierć pana Hersha Libkina z Sacramento w stanie Kalifornia</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/zywot-i-smierc-pana-hersha-libkina-z-sacramento-w-stanie-kalifornia" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Adam Orzechowski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9194" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Sobota</span><br /><span class="dzien-numer">19</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">16:00</span><br /><span class="lista-wydarzenie-nazwa">Niepokój</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/niepokoj" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Grzegorz Wiśniewski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Kameralna, Sopot</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">16:00</span><br /><span class="lista-wydarzenie-nazwa">Ciemności kryją ziemię</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/ciemnosci-kryja-ziemie" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Tomasz Fryzeł</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9216" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">18:30</span><br /><span class="lista-wydarzenie-nazwa">Jej słowo. Jego słowo.</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/jej-slowo-jego-slowo" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Adam Orzechowski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Malarnia, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9203" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Żywot i śmierć pana Hersha Libkina z Sacramento w stanie Kalifornia</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/zywot-i-smierc-pana-hersha-libkina-z-sacramento-w-stanie-kalifornia" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Adam Orzechowski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9195" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Niedziela</span><br /><span class="dzien-numer">20</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">16:00</span><br /><span class="lista-wydarzenie-nazwa">Ciemności kryją ziemię</span><div class="termin-info-dodatkowe">RODZICE W TEATRZE</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/ciemnosci-kryja-ziemie" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Tomasz Fryzeł</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Stara Apteka, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9217" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">16:00</span><br /><span class="lista-wydarzenie-nazwa">Niepokój</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://www.teatrwybrzeze.pl/spektakle/niepokoj" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Grzegorz Wiśniewski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Kameralna, Sopot</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9231" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">18:30</span><br /><span class="lista-wydarzenie-nazwa">Jej słowo. Jego słowo.</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/jej-slowo-jego-slowo" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Adam Orzechowski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Malarnia, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9204" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Żywot i śmierć pana Hersha Libkina z Sacramento w stanie Kalifornia</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/zywot-i-smierc-pana-hersha-libkina-z-sacramento-w-stanie-kalifornia" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Adam Orzechowski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9196" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Wtorek</span><br /><span class="dzien-numer">29</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">19:00</span><br /><span class="lista-wydarzenie-nazwa">Dziewczyna, która podeptała chleb</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/dziewczyna-ktora-podeptala-chleb" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Mariusz Grzegorzek</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Malarnia, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Środa</span><br /><span class="dzien-numer">30</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">18:00</span><br /><span class="lista-wydarzenie-nazwa">Potop</span><div class="termin-info-dodatkowe"></div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/potop" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Michał Siegoczyński</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 40.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><span class="float-md-right">Brak biletów</span></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                
+                <div class="terminy-w-dniu">
+                    <div class="lista-dzien">
+                        <span class="dzien-nazwa">Czwartek</span><br /><span class="dzien-numer">31</span>                    </div>
+                    <div class="lista-pozostale">
+                        <div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">16:00</span><br /><span class="lista-wydarzenie-nazwa">Testament psa</span><div class="termin-info-dodatkowe">SYLWESTER W TEATRZE</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/testament-psa" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Cezary Tomaszewski</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 230.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Scena Kameralna, Sopot</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/nienumerowane.html?id=9254" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div><div class="termin-informacje"><div class="termin-czas-nazwa"><span class="lista-czas">20:00</span><br /><span class="lista-wydarzenie-nazwa">Potop</span><div class="termin-info-dodatkowe">SYLWESTER W TEATRZE</div></div><div class="termin-dane"><ul class="termin-date-lista"><li><img src="/images/ikonysvg/alert-circle-i.svg" style="width: 15px; height: 15px" alt="" />&nbsp;&nbsp;<a href="https://teatrwybrzeze.pl/spektakle/potop" target="_blank">Informacje o wydarzeniu</a></li><li><img src="/images/ikonysvg/user-frame-32.svg" style="width: 16px; height: 16px" alt="" /><span>&nbsp;&nbsp;Reż. Michał Siegoczyński</span></li>                                        <li>
+                                            <img src="/images/ikonysvg/ticket-76.svg" style="width: 15px; height: 11px" alt=""/>
+                                            <span>&nbsp;&nbsp;Bilety od 420.00 zł</span>
+                                        </li>
+                                        <li><img src="/images/ikonysvg/hotel.svg" alt="" style="width: 16px; height: 16px" /><span>&nbsp;&nbsp;Duża Scena, Gdańsk</span> </li></ul></div><div class="termin-przycisk"><a href="https://bilety.teatrwybrzeze.pl/numerowane.html?id=9253" class="btn btn-small float-md-right kup-bilet-btn">Kup bilet</a></div></div>                    </div>
+                </div>
+                <div style="clear: both"></div>
+                    </div>
+    </div>        </div>
+    </div>
+    <div id="footer">
+     <div class="row container-fluid">
+         <div class="footer-block col-sm-12 col-md-3">
+             <img class="logo img-fluid" src="/images/layout/teatr-wybrzeze-logo2.png" alt="Teatr Wybrzeże Logo" />
+         </div>
+         <div class="footer-block col-sm-12 col-md-6" style="font-size: 12px">
+             <p class="d-none d-md-inline-block">Teatr Wybrzeże, ul. Świętego Ducha 2, <span class="text-nowrap">80-834 Gdańsk.</span> <span class="text-nowrap">tel. 58 301 70 21</span></p>
+             <p class="d-inline-block d-md-none">Teatr Wybrzeże, ul. Świętego Ducha 2, <span class="text-nowrap">80-834 Gdańsk.</span></p>
+             <p class="d-inline-block d-md-none text-nowrap">tel. 58 301 70 21</p>
+
+         </div>
+         <div class="footer-block col-sm-12 col-md-3">
+             <a href="https://www.facebook.com/Teatr-Wybrze%C5%BCe-106264892736182/" class="social-btn-wrapper facebook-icon" title="Portal społecznościowy Facebook">
+                 <!--                 <img class="footer-facebook" src="/images/ikonysvg/facebook.svg" alt="facebook" />-->
+             </a>
+             <a href="https://twitter.com/teatrwybrzeze" class="social-btn-wrapper twitter-icon" title="Portal społecznościowy Twitter">
+                 <!--                 <img class="footer-twitter" src="/images/ikonysvg/twitter.svg" alt="twitter" />-->
+             </a>
+             <a href="https://www.instagram.com/teatrwybrzeze/" class="social-btn-wrapper instagram-icon" title="Portal społecznościowy Instagram">
+                 <!--                 <img class="footer-instagram" src="/images/ikonysvg/instagram.svg" alt="instagram" />-->
+             </a>
+
+         </div>
+
+    </div>
+    <br />
+    <div class="row container-fluid mt-4">
+        <div class="col-12 text-center text-muted iksoris-info pb-4">
+            <a href="https://www.iksoris.pl" title="System rezerwacji i sprzedaży biletów iKsoris">System rezerwacji i sprzedaży biletów iKsoris</a> &copy; SoftCOM 2018 Wrocław. Wszystkie prawa zastrzeżone        </div>
+    </div>
+</div></div>
+
+<!-- Search Modal -->
+<div class="modal fade" id="searchModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog search-modal-dialog" role="document">
+        <div class="modal-content search-modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel"></h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true"><img src="/images/ikonysvg/simple-remove.svg" alt=""/></span>
+                </button>
+            </div>
+            <div class="modal-body container">
+                <div class="page-visible-title">Szukaj</div>
+                <div class="wyszukiwarka" style="display: block;">
+                    <div class="total-found-result text-center mb-4"></div>
+                    <form class="szukaj-form" action="https://bilety.teatrwybrzeze.pl/towary/index.html">
+                        <input name="szukaj" type="hidden" value="Szukaj">
+                        <div class="input-group">
+                            <input name="szukaj-text" class="form-control szukaj-text" placeholder="Rozpocznij nowe wyszukiwanie" aria-label="wyszukaj">
+                            <div class="input-group-append">
+                                <button class="search-button"><img src="/images/ikonysvg/shopsearch.svg"></button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Notice Modal -->
+<div class="modal" tabindex="-1" role="dialog" id="notice-modal">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <!--                    <h5 class="modal-title">Modal title</h5>-->
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-right: initial; margin-top: initial">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="notice-modal-body modal-body">
+                            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Zamknij</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

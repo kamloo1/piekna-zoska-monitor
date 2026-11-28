@@ -1,0 +1,12 @@
+{
+  "alert_awarii_wyslany": false,
+  "awaria_od": null,
+  "bledy_z_rzedu": 0,
+  "kolejka": [],
+  "ostatni_blad": null,
+  "ostatni_check_id": null,
+  "ostatni_pelny_skan": null,
+  "ostatnie_uruchomienie": null,
+  "terminy": {},
+  "wyslane_id": {}
+}

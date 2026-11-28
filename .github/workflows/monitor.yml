@@ -1,0 +1,63 @@
+name: Monitor biletów Piękna Zośka
+
+on:
+  schedule:
+    # co 10 minut, z przesunięciem od pełnych godzin (czas UTC)
+    - cron: "3,13,23,33,43,53 * * * *"
+  workflow_dispatch:
+    inputs:
+      pelny_skan:
+        description: "Wymuś pełny skan 12 miesięcy"
+        type: boolean
+        default: false
+
+# Ręczne i zaplanowane uruchomienia nigdy nie działają równocześnie.
+concurrency:
+  group: piekna-zoska-monitor
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalacja zależności
+        run: pip install -r requirements.txt
+
+      - name: Sprawdzenie dostępności
+        run: python monitor.py check ${{ inputs.pelny_skan && '--full' || '' }}
+
+      # Kolejka powiadomień trafia na GitHub PRZED wysyłką.
+      # Jeśli ten krok się nie uda, kolejne kroki (w tym wysyłka) się nie wykonają.
+      - name: Zapis stanu przed wysyłką
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- state.json; then echo "Stan bez zmian."; exit 0; fi
+          git add state.json
+          git commit -m "Stan: sprawdzenie"
+          git pull --rebase
+          git push
+
+      - name: Wysyłka powiadomień
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python monitor.py send
+
+      - name: Zapis stanu po wysyłce
+        run: |
+          if git diff --quiet -- state.json; then echo "Stan bez zmian."; exit 0; fi
+          git add state.json
+          git commit -m "Stan: wysyłka"
+          git pull --rebase
+          git push
