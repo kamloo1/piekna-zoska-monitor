@@ -1,11 +1,11 @@
 {
   "alert_awarii_wyslany": false,
-  "awaria_od": "2026-12-17T17:40:30+01:00",
-  "bledy_z_rzedu": 1,
+  "awaria_od": null,
+  "bledy_z_rzedu": 0,
   "kolejka": [],
   "ostatni_blad": "2027-10: https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&data_od=2027-10-01&data_do=2027-10-31: HTTP 502",
-  "ostatni_check_id": "afed18c059c6",
-  "ostatni_pelny_skan": "2026-12-17T17:40:30+01:00",
+  "ostatni_check_id": "1f9f645846dc",
+  "ostatni_pelny_skan": "2026-12-17T18:54:14+01:00",
   "ostatnie_uruchomienie": "2026-12-17",
   "terminy": {},
   "wyslane_id": {}
