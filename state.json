@@ -1,11 +1,23 @@
 {
-  "alert_awarii_wyslany": false,
+  "alert_awarii_wyslany": true,
   "awaria_od": "2026-12-22T23:00:29+01:00",
-  "bledy_z_rzedu": 2,
-  "kolejka": [],
+  "bledy_z_rzedu": 3,
+  "kolejka": [
+    {
+      "id": "awaria|2026-12-22T23:00:29+01:00",
+      "klucz": null,
+      "link": "https://bilety.teatrwybrzeze.pl/",
+      "priorytet": 3,
+      "tresc": "Nie udało się sprawdzić biletów 3 razy z rzędu.\nOstatni błąd: 2026-12: https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&data_od=2026-12-01&data_do=2026-12-31: HTTP 503",
+      "typ": "awaria",
+      "tytul": "Monitor biletów nie działa",
+      "uruchomienie": "fe0f66463f10",
+      "utworzono": "2026-12-23T01:50:22+01:00"
+    }
+  ],
   "ostatni_blad": "2026-12: https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&data_od=2026-12-01&data_do=2026-12-31: HTTP 503",
-  "ostatni_check_id": "29811d14f596",
-  "ostatni_pelny_skan": "2026-12-23T00:15:07+01:00",
+  "ostatni_check_id": "fe0f66463f10",
+  "ostatni_pelny_skan": "2026-12-23T01:50:22+01:00",
   "ostatnie_uruchomienie": "2026-12-23",
   "terminy": {},
   "wyslane_id": {}
