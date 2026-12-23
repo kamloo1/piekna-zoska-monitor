@@ -1,11 +1,11 @@
 {
   "alert_awarii_wyslany": true,
   "awaria_od": "2026-12-22T23:00:29+01:00",
-  "bledy_z_rzedu": 3,
+  "bledy_z_rzedu": 4,
   "kolejka": [],
   "ostatni_blad": "2026-12: https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&data_od=2026-12-01&data_do=2026-12-31: HTTP 503",
-  "ostatni_check_id": "fe0f66463f10",
-  "ostatni_pelny_skan": "2026-12-23T01:50:22+01:00",
+  "ostatni_check_id": "88e501115bcc",
+  "ostatni_pelny_skan": "2026-12-23T02:48:54+01:00",
   "ostatnie_uruchomienie": "2026-12-23",
   "terminy": {},
   "wyslane_id": {
