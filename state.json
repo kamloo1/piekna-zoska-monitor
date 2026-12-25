@@ -4,7 +4,7 @@
   "bledy_z_rzedu": 0,
   "kolejka": [],
   "ostatni_blad": "2026-12: https://bilety.teatrwybrzeze.pl/termin.html?widok=lista&data_od=2026-12-01&data_do=2026-12-31: HTTP 503",
-  "ostatni_check_id": "1be9e3ad2618",
+  "ostatni_check_id": "9caf83e88cbc",
   "ostatni_pelny_skan": "2026-12-25T16:24:35+01:00",
   "ostatnie_uruchomienie": "2026-12-25",
   "terminy": {},
